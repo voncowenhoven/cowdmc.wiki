@@ -1,0 +1,1 @@
+Welcome to the cowdmc wiki! This is the source of documentation for cowdmc.
