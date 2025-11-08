@@ -47,3 +47,5 @@ if (h != 0 || v != 0) {
 }
 ```
 
+Then you're done! If you're confused, cowdmc comes with an example project you can open and learn from. The best way to learn code is by reading and writing it. Good luck!
+
