@@ -11,5 +11,3 @@ It's a good statement of intent, but it produces problems for developers who wan
 
 ## Why Apache as the license? Why not MIT?
 My first thought was to put it under the AGPLv3 for maximum freedom, but part of this project spawned out of my frustration with TDMC's license and I want people to be able to use this code how they want, even for proprietary commercial products, without fear of getting in trouble. I want using it to be frictionless.
-
-MIT isn't bad but it's the ultimate paper tiger license. It's an invitation for people (large corporations included) to benefit from your code for free and give nothing back in return. Apache at least gives you strong protections against patent trolls and other people trying to mess with you.
